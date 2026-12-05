@@ -2,7 +2,7 @@
 
 **A slideshow for a waiting-room TV that you run from your phone. It keeps going offline and has its own background radio.**
 
-Live demo: **LIVE_URL**. Open the TV on a laptop, then the remote on your phone.
+Live demo: **<https://lobby-cianmccaul.vercel.app>**. Open the TV on a laptop, then the remote on your phone.
 
 Lobby spun out of a waiting-room TV I built for a real clinic. The demo is set up for **Brightside Dental**, a made-up
 practice with its own name, logo, colours and copy.
